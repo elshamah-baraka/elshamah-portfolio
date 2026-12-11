@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://elshamahbaraka-portfolio.pages.dev/sitemap.xml
